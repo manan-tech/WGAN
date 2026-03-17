@@ -2,6 +2,8 @@
 
 A professional implementation of a **Wasserstein Generative Adversarial Network (WGAN)** trained on the **CIFAR-10** dataset, featuring a high-performance training script and a premium **Streamlit** dashboard for exploration.
 
+🔗 **Live App**: [manan-wgan.streamlit.app](https://manan-wgan.streamlit.app)
+
 ## 🌟 Features
 
 - **Robust WGAN Core**: Implementation using the Wasserstein distance with Weight Clipping for stable training.
